@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh --version)",
+      "Bash(git --version)",
+      "Bash(git config --global user.name)",
+      "Bash(git config --global user.email)",
+      "Bash(gh auth status)",
+      "Bash(export PATH=\"$PATH:/c/Program Files/GitHub CLI\")",
+      "Bash(gh repo list TheSyckBoy --limit 50)",
+      "Bash(gh api /users/TheSyckBoy)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\(''Name:'', d.get\\(''name''\\)\\); print\\(''Bio:'', d.get\\(''bio''\\)\\); print\\(''Location:'', d.get\\(''location''\\)\\); print\\(''Company:'', d.get\\(''company''\\)\\); print\\(''Blog:'', d.get\\(''blog''\\)\\); print\\(''Followers:'', d.get\\(''followers''\\)\\); print\\(''Public Repos:'', d.get\\(''public_repos''\\)\\)\")",
+      "Bash(gh api users/TheSyckBoy)",
+      "Bash(~/.bashrc)",
+      "Bash(git init)",
+      "Bash(git add README.md)",
+      "Bash(git commit -m \"Add GitHub profile README\")",
+      "Bash(gh repo create TheSyckBoy --public --description \"GitHub profile README\" --source=. --remote=origin --push)",
+      "Bash(git add .)",
+      "Bash(git commit -m \"Initial setup: templates, CLAUDE.md, README\")",
+      "Bash(gh repo create \"GitHub-Memory-Bank\" --public --description \"Claude Code templates and project memory hub\" --source=. --remote=origin --push)"
+    ]
+  }
+}
